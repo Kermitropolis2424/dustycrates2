@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@900&family=Oswald:wght@700&family=Impact&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Georgia:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-white text-black;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  line-height: 1.5;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Impact', 'Oswald', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+}
+
+.logo-font {
+  font-family: 'Roboto Slab', serif;
+  font-weight: 900;
+  letter-spacing: normal;
+}
+
+.georgia-font {
+  font-family: 'Georgia', serif;
+}
+
+.magazine-box {
+  border: 1px solid #000;
+  padding: 0.75rem;
+  background: #fff;
+}
+
+.red-accent {
+  color: #B22222;
+}
+
+.bg-red-accent {
+  background-color: #B22222;
+}
+
+.gray-bg {
+  background-color: #808080;
+}
+
+.search-input {
+  border: 2px inset #000;
+  background-color: #fff;
+  padding: 0.25rem 0.5rem;
+  font-family: 'Georgia', serif;
+}
+
+.image-filter {
+  filter: grayscale(100%) contrast(1.2) brightness(0.9);
+}
+
+.image-filter-color {
+  filter: saturate(1.5) contrast(1.1) brightness(0.8);
+  -webkit-filter: saturate(1.5) contrast(1.1) brightness(0.8);
+}
